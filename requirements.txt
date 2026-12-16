@@ -1,0 +1,7 @@
+# Smart Parking Lot Management and Queue Simulator
+# Python 3.11+ (tested on 3.14)
+#
+# GUI toolkit
+customtkinter==5.2.2
+#
+# Tests use the standard library unittest module.
