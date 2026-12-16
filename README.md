@@ -127,6 +127,34 @@ data-structure libraries are used.
 
 ---
 
+## Screenshots
+
+The screenshots below were captured from the running application using demo
+data (a full 20-slot lot, two vehicles in the waiting queue, and three
+completed parking sessions).
+
+### Dashboard
+
+![Dashboard showing occupied slots, counters, and revenue](screenshots/dashboard.png)
+
+### Vehicle Registration
+
+![Vehicle registration, search, checkout, and undo page](screenshots/registration.png)
+
+### Waiting Queue
+
+![FIFO waiting queue with two waiting vehicles](screenshots/waiting-queue.png)
+
+### Parking History
+
+![Completed parking sessions with entry, exit, and fee details](screenshots/parking-history.png)
+
+### Data Structures Visualizer
+
+![Live Array, Queue, LinkedList, and Stack visualization](screenshots/data-structures.png)
+
+---
+
 ## System Workflow
 
 ```text
